@@ -1,4 +1,4 @@
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=kokushin&theme=0)](https://git-wrapped.com/profiles/kokushin)
+![@kokushin's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=kokushin&theme=0)](https://git-wrapped.com/2026/kokushin)
 
 ## Profile
 
